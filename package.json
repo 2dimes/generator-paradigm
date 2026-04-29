@@ -40,7 +40,7 @@
   },
   "dependencies": {
     "chalk": "^2.1.0",
-    "lodash": "^4.17.19",
+    "lodash": "^4.18.1",
     "mkdirp": "^1.0.4",
     "sort-package-json": "^1.50.0",
     "yeoman-generator": "^2.0.1",
